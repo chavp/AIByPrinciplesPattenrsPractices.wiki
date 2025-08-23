@@ -26,3 +26,7 @@ Data Visualization
 
 Front-End
   - Streamli
+
+LLM
+  - LangChain
+  - LLamaIndex
