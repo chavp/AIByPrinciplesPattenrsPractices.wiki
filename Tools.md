@@ -13,4 +13,4 @@ Data Preparation & Processing
 
 Natural Language Processing
   - Natural Language Toolkit (NLTK)
-  - Hugging Face Transformer
+  - Hugging Face Transformers
