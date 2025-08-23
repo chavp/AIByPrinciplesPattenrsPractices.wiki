@@ -26,7 +26,17 @@ Data Visualization
 
 Front-End
   - Streamli
+  - OpenWebUI
+  - ChatbotUI
 
 LLM
   - LangChain
   - LLamaIndex
+
+Vector Store
+  - Pincone
+  - Weaviate
+
+Agent
+  - LangGraph
+  - CrewAI
