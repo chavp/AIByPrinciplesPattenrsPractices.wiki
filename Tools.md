@@ -14,3 +14,15 @@ Data Preparation & Processing
 Natural Language Processing
   - Natural Language Toolkit (NLTK)
   - Hugging Face Transformers
+
+Compunter Vision
+  - OpenCV
+  - Hugging Face Transformers + TorchVision
+
+Data Visualization
+  - Matplotlib
+  - Seaborn
+  - Ploty
+
+Front-End
+  - Streamli
