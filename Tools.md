@@ -10,3 +10,7 @@ Data Preparation & Processing
   - NumPy
   - Pandas
   - Dask
+
+Natural Language Processing
+  - Natural Language Toolkit (NLTK)
+  - Hugging Face Transformer
