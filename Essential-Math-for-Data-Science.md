@@ -1,4 +1,4 @@
-หนังสือ **"Essential Math for Data Science" โดย Thomas Nield** เป็นคู่มือที่ครอบคลุมซึ่งมีวัตถุประสงค์เพื่อสอนพื้นฐานทางคณิตศาสตร์ที่จำเป็นสำหรับผู้ที่ต้องการเป็นเลิศในสาขาวิทยาการข้อมูล (data science), การเรียนรู้ของเครื่อง (machine learning) และสถิติ.
+หนังสือ **"Essential Math for Data Science" โดย Thomas Nield** เป็นคู่มือที่ครอบคลุมซึ่งมีวัตถุประสงค์เพื่อสอนพื้นฐานทางคณิตศาสตร์ที่จำเป็นสำหรับผู้ที่ต้องการเป็นเลิศในสาขาวิทยาการข้อมูล (data science), การเรียนรู้ของเครื่อง (machine learning) และสถิติ (statistics).
 
 <p align="center">
 <img src="https://m.media-amazon.com/images/I/81RiDmmmEBL._SL1500_.jpg" 
