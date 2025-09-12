@@ -61,3 +61,8 @@
 รายการนี้ครอบคลุมตั้งแต่ **ทฤษฎีพื้นฐาน** (complexity theory, information theory) ไปจนถึง **การประยุกต์ใช้จริง** (machine translation, question answering) โดยแสดงให้เห็นวิวัฒนาการของ AI จาก RNNs ยุคแรก ผ่าน CNNs สำหรับ computer vision ไปถึง Transformers ที่ปฏิวัติ NLP
 
 ที่น่าสนใจคือ Sutskever เลือกบทความที่ไม่เพียงแต่มีผลกระทบทางเทคนิค แต่ยังเป็นการเปลี่ยนแปลงความคิดพื้นฐานเกี่ยวกับการเรียนรู้และการประมวลผลข้อมูล รายการนี้จึงเป็นแผนที่การเรียนรู้ที่ดีสำหรับใครที่ต้องการเข้าใจ AI และ deep learning อย่างลึกซึ้ง
+
+***
+
+Source
+- https://aiconnections.substack.com/p/ilya-sutskevers-reading-list
