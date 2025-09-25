@@ -31,3 +31,11 @@ Spec-Kit เป็นเครื่องมือที่พัฒนาโ�
 - รองรับ design systems และข้อกำหนดการปฏิบัติตามกฎระเบียบ
 
 โปรเจคนี้เป็นโอเพนซอร์สภายใต้ MIT License และเป็นการทดลองแนวทางใหม่ในการพัฒนาซอฟต์แวร์ที่อาศัย AI เป็นหลัก
+
+***
+
+> powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
+> $env:Path = "C:\Users\Parinya.c\.local\bin;$env:Path"
+> uv tool install specify-cli --from git+https://github.com/github/spec-kit.git
+> specify init <PROJECT_NAME>
+> specify check
