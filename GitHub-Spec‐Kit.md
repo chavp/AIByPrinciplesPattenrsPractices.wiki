@@ -1,5 +1,3 @@
-I'll fetch the GitHub repository you've linked to provide you with a summary.**GitHub Spec-Kit สรุป**
-
 Spec-Kit เป็นเครื่องมือที่พัฒนาโดย GitHub เพื่อส่งเสริมแนวคิด "Spec-Driven Development" ซึ่งเป็นการพลิกแนวคิดการพัฒนาซอฟต์แวร์แบบดั้งเดิม
 
 **แนวคิดหลัก:**
