@@ -39,3 +39,4 @@ Spec-Kit เป็นเครื่องมือที่พัฒนาโ�
 > uv tool install specify-cli --from git+https://github.com/github/spec-kit.git
 > specify init <PROJECT_NAME>
 > specify check
+> npm install -g @google/gemini-cli@nightly
