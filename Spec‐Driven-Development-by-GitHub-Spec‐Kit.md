@@ -71,11 +71,15 @@ Spec Kit ทำงานร่วมกับ AI coding assistants ต่าง�
 
 > uv tool install specify-cli --from git+https://github.com/github/spec-kit.git
 
+ติดตั้ง gemini
+
+> npm install -g @google/gemini-cli@nightly
+
+สร้าง project ให้เลือก gemini
+
 > specify init <PROJECT_NAME>
 
 > specify check
-
-> npm install -g @google/gemini-cli@nightly
 
 > cd <PROJECT_NAME>
 
