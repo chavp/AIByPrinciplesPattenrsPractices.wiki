@@ -75,6 +75,12 @@ Spec Kit ทำงานร่วมกับ AI coding assistants ต่าง�
 
 > npm install -g @google/gemini-cli@nightly
 
+ทางเลือกอื่น copilot, claud code
+
+> npm install -g @github/copilot
+
+> npm install -g @anthropic-ai/claude-code
+
 สร้าง project ให้เลือก gemini
 
 > specify init <PROJECT_NAME>
