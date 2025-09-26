@@ -66,8 +66,19 @@ Spec Kit ทำงานร่วมกับ AI coding assistants ต่าง�
 ***
 
 > powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
+
 > $env:Path = "C:\Users\Parinya.c\.local\bin;$env:Path"
+
 > uv tool install specify-cli --from git+https://github.com/github/spec-kit.git
+
 > specify init <PROJECT_NAME>
+
 > specify check
+
 > npm install -g @google/gemini-cli@nightly
+
+> cd <PROJECT_NAME>
+
+> gemini
+
+^^
